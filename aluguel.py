@@ -1,0 +1,5 @@
+dias = int(input('quantos dias alugados? '))
+km = float(input('quantos km rodados? '))
+litros = float(input('quantos litros por dia? '))
+pago = (dias * 150) + (km * 0.35) + (litros * 6.00)
+print('o total a pagar é de R${:.2f}'.format(pago))
